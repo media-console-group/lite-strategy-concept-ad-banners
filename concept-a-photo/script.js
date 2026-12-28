@@ -6,7 +6,7 @@
  * don't wrap it in a function or bundle it — or most exchanges' macro
  * scanners won't find it.
  */
-var clickTag = "https://gracinting.github.io/litestrategy-ir-concept/";
+var clickTag = "https://media-console-group.github.io/litestrategy-ir-concept/";
 
 (function () {
   var banner = document.getElementById('banner');
